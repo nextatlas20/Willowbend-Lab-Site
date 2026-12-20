@@ -1,0 +1,114 @@
+{
+  "lab_name": "Willowbend Interaction Lab",
+  "institution": "Northgate Institute of Technology",
+  "contact_email": "contact@willowbendlab.org",
+  "research_areas": [
+    "Haptic Feedback",
+    "Embodied Interaction",
+    "Mixed-Initiative Creativity",
+    "Accessible Computing"
+  ],
+  "team": {
+    "Principal Investigator": [
+      {
+        "name": "Amara Okafor",
+        "focus": "haptic feedback and embodied interaction"
+      }
+    ],
+    "Postdoctoral Researchers": [
+      {
+        "name": "Sofia Lindqvist",
+        "focus": "peripheral interaction and shared-space computing"
+      },
+      {
+        "name": "Ravi Menon",
+        "focus": "mixed-initiative creative tools and trust calibration"
+      }
+    ],
+    "PhD Students": [
+      {
+        "name": "Mei-Lin Chen",
+        "focus": "gaze-aware interfaces"
+      },
+      {
+        "name": "Daniel Osei",
+        "focus": "low-latency remote music performance"
+      },
+      {
+        "name": "Priya Raman",
+        "focus": "accessible museum technologies and tangible storytelling"
+      }
+    ],
+    "Master's Students": [
+      {
+        "name": "Jonas Weber",
+        "focus": "haptic cue design"
+      }
+    ],
+    "Alumni": [
+      {
+        "name": "Hannah Cho",
+        "focus": "Research Scientist at Brightline Labs"
+      },
+      {
+        "name": "Tomás Ferreira",
+        "focus": "Interaction Designer at the Novi Museum"
+      }
+    ]
+  },
+  "publications": [
+    {
+      "title": "Adaptive Haptic Cues for Motor Skill Transfer",
+      "year": 2025,
+      "venue": "CHI 2025",
+      "authors": ["Jonas Weber", "Amara Okafor", "Sofia Lindqvist"]
+    },
+    {
+      "title": "Beyond Gaze: Peripheral Interaction in Shared Spaces",
+      "year": 2025,
+      "venue": "UIST 2025",
+      "authors": ["Sofia Lindqvist", "Mei-Lin Chen", "Amara Okafor"]
+    },
+    {
+      "title": "Calibrating Trust in Mixed-Initiative Creative Tools",
+      "year": 2024,
+      "venue": "CSCW 2024",
+      "authors": ["Ravi Menon", "Hannah Cho", "Amara Okafor"]
+    },
+    {
+      "title": "Sonic Proxies for Remote Collaboration",
+      "year": 2023,
+      "venue": "CHI 2023",
+      "authors": ["Daniel Osei", "Amara Okafor"]
+    },
+    {
+      "title": "Tangible Storytelling for Museum Accessibility",
+      "year": 2022,
+      "venue": "TEI 2022",
+      "authors": ["Priya Raman", "Tomás Ferreira", "Amara Okafor"]
+    },
+    {
+      "title": "Design Patterns for Low-Latency Remote Music Ensembles",
+      "year": 2021,
+      "venue": "NIME 2021",
+      "authors": ["Amara Okafor", "Daniel Osei"]
+    }
+  ],
+  "open_positions": [
+    {
+      "title": "PhD Student in Accessible Computing",
+      "commitment": "Full-time",
+      "deadline": "2026-01-31"
+    },
+    {
+      "title": "Postdoctoral Researcher in Haptic Interaction",
+      "commitment": "Full-time",
+      "deadline": "2026-02-15"
+    },
+    {
+      "title": "Research Assistant in Embodied Interaction",
+      "commitment": "Part-time (20 hours per week)",
+      "deadline": "2026-03-10"
+    }
+  ]
+}
